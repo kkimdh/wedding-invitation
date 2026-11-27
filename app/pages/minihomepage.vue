@@ -111,8 +111,10 @@
             </p>
             <img
               src="/images/miniroom-loop.gif"
-              alt="신랑 신부 캐릭터가 방을 돌아다니는 모습"
-              class="pixelated block aspect-[16/10] w-full"
+              alt="신랑 신부 캐릭터가 방에서 노는 모습"
+              width="1200"
+              height="896"
+              class="pixelated block h-auto w-full"
             />
           </div>
         </section>
